@@ -1,31 +1,22 @@
-<h1 align="center">Yulai Zhang</h1>
-
-<p align="center"><strong>具身智能与强化学习 &nbsp;·&nbsp; Embodied AI &amp; Reinforcement Learning</strong></p>
+<a name="top"></a>
 
 <p align="center">
-  我在 MuJoCo 和 Unity 中研究机器人如何感知目标、协调双手并保持平衡。<br>
+  <img src="./assets/r1-lab.png" width="100%" alt="Yulai Zhang · 具身智能与强化学习 · Embodied AI and Reinforcement Learning. Unitree R1 and simulated Dex3-1 fingertip forces. Python, MuJoCo, PyTorch, OpenCV, Unity, C#.">
+</p>
+
+<p align="center">
+  <a href="https://zhangyulai.github.io/Yulai-Zhang/"><img src="./assets/web.svg" width="32%" alt="学术主页 · Website"></a>&nbsp;<a href="#projects"><img src="./assets/jump.svg" width="32%" alt="项目分类 · Index"></a>&nbsp;<a href="https://github.com/zhangyulai?tab=repositories"><img src="./assets/repos.svg" width="32%" alt="全部仓库 · Repositories"></a>
+</p>
+
+<p align="center">
+  我用 MuJoCo 和 Unity 研究机器人如何追踪目标、协调双手并保持平衡。<br>
   I build simulations to study how robots track objects, coordinate both hands and stay balanced.
 </p>
 
-<p align="center">
-  <a href="https://zhangyulai.github.io/Yulai-Zhang/">学术主页 · Website</a> &nbsp; / &nbsp;
-  <a href="#projects">项目分类 · Index</a> &nbsp; / &nbsp;
-  <a href="https://github.com/zhangyulai?tab=repositories">全部仓库 · Repositories</a>
-</p>
+<p><img src="./assets/selected.svg" width="100%" alt="精选项目 · Selected work"></p>
 
-<p align="center">
-  <img src="./assets/stack/python.svg" height="22" alt="Python">
-  <img src="./assets/stack/mujoco.svg" height="22" alt="MuJoCo">
-  <img src="./assets/stack/pytorch.svg" height="22" alt="PyTorch">
-  <img src="./assets/stack/opencv.svg" height="22" alt="OpenCV">
-  <img src="./assets/stack/unity.svg" height="22" alt="Unity">
-  <img src="./assets/stack/sharp.svg" height="22" alt="C#">
-</p>
-
-## 精选项目 · Selected work
-
-点击图片查看源码，展开视频可在本页播放。  
-Open a project from its image or expand a demo to watch it here.
+点击图片查看源码，展开视频可在本页播放。<br>
+Select an image for the code or expand a demo to watch it here.
 
 <table>
 <tr>
@@ -91,14 +82,14 @@ https://github.com/user-attachments/assets/1af627f5-a5bd-45ee-9e76-54c764b22742
 </tr>
 </table>
 
-五段机器人视频均为 MuJoCo 仿真实录。各项目仓库内提供完整录像及运行说明。  
+五段机器人视频均为 MuJoCo 仿真实录。各项目仓库内提供完整录像及运行说明。<br>
 All five robot demos were recorded in MuJoCo. Each repository includes the full recording and instructions.
 
 <a name="projects"></a>
 
-## 项目分类 · Project index
+<p><img src="./assets/directory.svg" width="100%" alt="项目分类 · Project index"></p>
 
-### 人形机器人 · Humanoid robots
+### `01` 人形机器人 · Humanoid robots
 
 | 项目 · Repository | 内容 · Focus |
 |:--|:--|
@@ -108,7 +99,7 @@ All five robot demos were recorded in MuJoCo. Each repository includes the full 
 | [R1_LionDance](https://github.com/zhangyulai/R1_LionDance) | 双机全身运动协同<br>Synchronized whole-body control |
 | [R1 Three-Ball Cascade](https://github.com/zhangyulai/R1-three-ball-cascade-judggling) | 三球交替抛接与轨迹估计<br>Contact-based throws and catches |
 
-### 机器人仿真与竞赛 · Simulation & competitions
+### `02` 机器人仿真与竞赛 · Simulation & competitions
 
 | 项目 · Repository | 内容 · Focus |
 |:--|:--|
@@ -117,7 +108,7 @@ All five robot demos were recorded in MuJoCo. Each repository includes the full 
 | [RobotSoccerOfTinker](https://github.com/zhangyulai/RobotSoccerOfTinker) | 寻球、点球与一对一对抗<br>Ball search, penalty kicks and 1v1 play |
 | [Unity-RL-Playground](https://github.com/zhangyulai/Unity-RL-Playground) | 格物仿真与强化学习平台<br>Embodied AI simulation · Fork of [loongOpen](https://github.com/loongOpen/Unity-RL-Playground) |
 
-### 语音控制与机器学习 · Voice control & machine learning
+### `03` 语音控制与机器学习 · Voice control & machine learning
 
 | 项目 · Repository | 内容 · Focus |
 |:--|:--|
@@ -125,10 +116,14 @@ All five robot demos were recorded in MuJoCo. Each repository includes the full 
 | [xiaozhi_ControllerRobot](https://github.com/zhangyulai/xiaozhi_ControllerRobot) | 小智 AI 移动指令转按键<br>Voice commands mapped to keystrokes |
 | [ML-Project](https://github.com/zhangyulai/ML-Project) | 随机森林分类鸢尾花<br>Iris classification with a random forest |
 
-### 数字孪生与网站 · Digital twins & web
+### `04` 数字孪生与网站 · Digital twins & web
 
 | 项目 · Repository | 内容 · Focus |
 |:--|:--|
 | [TwinCitySafe](https://github.com/zhangyulai/TwinCitySafe) | 园区安全与应急推演<br>Web3D risk assessment and emergency drills |
 | [FutureSchool](https://github.com/zhangyulai/FutureSchool) | 未来大学响应式网站<br>Responsive university website |
 | [Yulai-Zhang](https://github.com/zhangyulai/Yulai-Zhang) | 个人学术主页源码<br>Source for my [academic website](https://zhangyulai.github.io/Yulai-Zhang/) |
+
+---
+
+[横幅与仿真数据 · Artwork and simulation data](./assets/CREDITS.md) &nbsp; · &nbsp; [返回顶部 · Back to top](#top)
