@@ -8,11 +8,6 @@
   <a href="https://zhangyulai.github.io/Yulai-Zhang/"><img src="./assets/web.svg" width="32%" alt="学术主页 · Website"></a>&nbsp;<a href="#projects"><img src="./assets/jump.svg" width="32%" alt="项目分类 · Index"></a>&nbsp;<a href="https://github.com/zhangyulai?tab=repositories"><img src="./assets/repos.svg" width="32%" alt="全部仓库 · Repositories"></a>
 </p>
 
-<p align="center">
-  我用 MuJoCo 和 Unity 研究机器人如何追踪目标、协调双手并保持平衡。<br>
-  I build simulations to study how robots track objects, coordinate both hands and stay balanced.
-</p>
-
 <p><img src="./assets/selected.svg" width="100%" alt="精选项目 · Selected work"></p>
 
 点击图片查看源码，展开视频可在本页播放。<br>
