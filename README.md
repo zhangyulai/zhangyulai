@@ -89,9 +89,6 @@ https://github.com/user-attachments/assets/1af627f5-a5bd-45ee-9e76-54c764b22742
 </tr>
 </table>
 
-六个机器人项目均使用 MuJoCo 仿真。各仓库提供完整录像及运行说明。<br>
-All six robot demos were recorded in MuJoCo. Each repository includes full recordings and setup instructions.
-
 <a name="projects"></a>
 
 <p><img src="./assets/directory.svg" width="100%" alt="项目分类 · Project index"></p>
