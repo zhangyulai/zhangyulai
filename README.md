@@ -10,9 +10,6 @@
 
 <p><img src="./assets/selected.svg" width="100%" alt="精选项目 · Selected work"></p>
 
-点击图片查看源码。带 ▶ 的视频可展开播放。<br>
-Open a project from its image, or expand a ▶ demo to watch it here.
-
 <table>
 <tr>
 <td width="50%" valign="middle">
