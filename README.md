@@ -10,10 +10,22 @@
 
 <p><img src="./assets/selected.svg" width="100%" alt="精选项目 · Selected work"></p>
 
-点击图片查看源码，展开视频可在本页播放。<br>
-Select an image for the code or expand a demo to watch it here.
+点击图片查看源码。带 ▶ 的视频可展开播放。<br>
+Open a project from its image, or expand a ▶ demo to watch it here.
 
 <table>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://github.com/zhangyulai/R1_ShopBot"><img src="./assets/shopbot.webp" alt="R1 在超市推车、取货、扫码结账 · R1-ShopBot in MuJoCo" width="100%"></a>
+</td>
+<td width="50%" valign="middle">
+<p><strong><a href="https://github.com/zhangyulai/R1_ShopBot">超市购物 · R1-ShopBot</a></strong></p>
+<p>“帮我买一罐可乐、一盒牛奶和一包薯片。”</p>
+<p>R1 双手推车，用头部 RGB-D 相机找货，双 Dex1-1 夹爪完成取放。到收银台后，逐件扫码，合计 <strong>¥17.00</strong>。</p>
+<p>From a Chinese shopping list to a receipt in MuJoCo. The R1 pushes a cart, picks three items and scans each one at checkout.</p>
+<p><a href="https://github.com/zhangyulai/R1_ShopBot#快速开始">运行项目 · Run</a> &nbsp;·&nbsp; <a href="https://github.com/zhangyulai/R1_ShopBot/blob/main/docs/VIDEO.md#本次片源和场景">视频 · Demos</a> &nbsp;·&nbsp; <a href="https://github.com/zhangyulai/R1_ShopBot/blob/main/docs/media/receipt.png">小票 · Receipt</a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/zhangyulai/R1_WarehouseSorting"><img src="./assets/warehouse.gif" alt="仓库分拣 · Warehouse sorting" width="100%"></a>
@@ -77,8 +89,8 @@ https://github.com/user-attachments/assets/1af627f5-a5bd-45ee-9e76-54c764b22742
 </tr>
 </table>
 
-五段机器人视频均为 MuJoCo 仿真实录。各项目仓库内提供完整录像及运行说明。<br>
-All five robot demos were recorded in MuJoCo. Each repository includes the full recording and instructions.
+六个机器人项目均使用 MuJoCo 仿真。各仓库提供完整录像及运行说明。<br>
+All six robot demos were recorded in MuJoCo. Each repository includes full recordings and setup instructions.
 
 <a name="projects"></a>
 
@@ -88,6 +100,7 @@ All five robot demos were recorded in MuJoCo. Each repository includes the full 
 
 | 项目 · Repository | 内容 · Focus |
 |:--|:--|
+| [R1_ShopBot](https://github.com/zhangyulai/R1_ShopBot) | 中文购物清单、双手推车、RGB-D 取货与扫码结账<br>Shopping from a Chinese order, cart pushing, RGB-D picking and checkout |
 | [R1_WarehouseSorting](https://github.com/zhangyulai/R1_WarehouseSorting) | 双 Dex3-1 灵巧手与动态分拣<br>RGB-D conveyor picking with two Dex3-1 hands |
 | [R1_HomeService](https://github.com/zhangyulai/R1_HomeService) | 开门、取物与负载步行<br>Bimanual fridge interaction and carrying |
 | [R1_HomeManipulation](https://github.com/zhangyulai/R1_HomeManipulation) | 三路相机、建图与导航<br>Three-camera perception, mapping and delivery |

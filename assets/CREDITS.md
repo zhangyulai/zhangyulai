@@ -18,3 +18,9 @@ The chart spans 14.76 seconds of simulated time. It shows 738 samples per finger
 - [Unitree R1 model](https://github.com/unitreerobotics/unitree_ros/tree/37e8cf528f1e2bded0cd615b63b7b66b6881b3cc/robots/r1_description) · [BSD 3-Clause](./UNITREE-LICENSE.txt) · [Model sources](https://github.com/zhangyulai/R1_WarehouseSorting/blob/main/THIRD_PARTY.md)
 - [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk) · [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) · [Noto Sans CJK](https://github.com/notofonts/noto-cjk) · [DejaVu Sans Mono](https://dejavu-fonts.github.io/)
 - Technology icons adapted from [Simple Icons](https://simpleicons.org/) via [Shields.io](https://shields.io/). The jointed arm is an original pictogram for simulation.
+
+## 超市购物 · R1-ShopBot
+
+[购物动图](./shopbot.webp)节选自 [R1-ShopBot 的 V5 仿真录像](https://github.com/zhangyulai/R1_ShopBot/blob/main/docs/VIDEO.md#本次片源和场景)。使用普通货架和种子 `201200`，片段以 2 倍速播放，12 秒循环。
+
+The 12-second loop shows excerpts from the V5 MuJoCo run with standard shelves and seed `201200`, played at 2× speed.
